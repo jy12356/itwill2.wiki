@@ -29,6 +29,7 @@
 1. 호스트 : itwillbs6.cafe24.com
 2. 사용자명 : itwillbs6
 3. 비밀번호 : itwillbs8030909
+4. PORT번호 : 21
 
 ## 업로드 위치
 1. WAR파일 ftp 업로드 위치 : /tomcat/webapps 파일올리기
