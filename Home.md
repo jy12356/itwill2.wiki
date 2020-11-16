@@ -10,8 +10,8 @@
 2. PW: itwillbs8030909
 
 ## 쁘띠 접속 정보(putty.exe 프로그램,DB백업/복구, 웹서버 시작/종료)
-1. 호스트네임 : itwillbs5.cafe24.com - open
-2. login : itwillbs5
+1. 호스트네임 : itwillbs6.cafe24.com - open
+2. login : itwillbs6
 3. password : itwillbs8030909
 
 ### 사용방법(명령어)
@@ -37,8 +37,8 @@
 ## 파일생성방법
 ### WAR
 1. context.xml  수정
-- url="jdbc:mysql://localhost/itwillbs5"
-- username="itwillbs5"
+- url="jdbc:mysql://localhost/itwillbs6"
+- username="itwillbs6"
 - password="itwillbs8030909"
 - => Model2.war 만들기 
 - => ftp 위치 /tomcat/webapps 파일올리기
@@ -50,6 +50,8 @@
 ### id : itwillbs6
 ### pass : it8030909
 ### mysql/ftp pass : itwillbs8030909
+
+CAFE24에서 계정관리에서 DB백업파일
 
 
 
