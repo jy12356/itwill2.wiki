@@ -13,7 +13,8 @@
 1. 호스트네임 : itwillbs6.cafe24.com - open
 2. login : itwillbs6
 3. password : itwillbs8030909
-
+4. POST번호 : 22
+ 
 ### 사용방법(명령어)
 1. 현위치 : pwd
 2. 파일목록 : ls
