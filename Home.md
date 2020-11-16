@@ -22,6 +22,7 @@
 5. ./shutdown.sh
 6. ./startup.sh
 7. 상위폴더이동 : cd ..
+8. 뒤로가기 : cd
 
 
 
