@@ -20,12 +20,12 @@
 
 ## 파일생성방법
 ### WAR
-context.xml  수정
-url="jdbc:mysql://localhost/itwillbs5"
-username="itwillbs5"
-password="itwillbs8030909"
-=> Model2.war 만들기 
-=> ftp 위치 /tomcat/webapps 파일올리기
+1. context.xml  수정
+- url="jdbc:mysql://localhost/itwillbs5"
+- username="itwillbs5"
+- password="itwillbs8030909"
+- => Model2.war 만들기 
+- => ftp 위치 /tomcat/webapps 파일올리기
 
 ### DB
 워크벤치 - Server - Export => ....sql 
