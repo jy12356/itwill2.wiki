@@ -14,6 +14,17 @@
 2. login : itwillbs5
 3. password : itwillbs8030909
 
+### 사용방법(명령어)
+1. 현위치 : pwd
+2. 파일목록 : ls
+3. 폴더이동 : cd tomcat
+4. 폴더이동 : cd bin
+5. ./shutdown.sh
+6. ./startup.sh
+7. 상위폴더이동 : cd ..
+
+
+
 ## 파일질라 설정 방법(ftp프로그램이용)
 1. 호스트 : itwillbs6.cafe24.com
 2. 사용자명 : itwillbs6
