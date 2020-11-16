@@ -9,6 +9,11 @@
 1. ID : itwillbs6
 2. PW: itwillbs8030909
 
+## 쁘띠 접속 정보(putty.exe 프로그램,DB백업/복구, 웹서버 시작/종료)
+1. 호스트네임 : itwillbs5.cafe24.com - open
+2. login : itwillbs5
+3. password : itwillbs8030909
+
 ## 파일질라 설정 방법(ftp프로그램이용)
 1. 호스트 : itwillbs6.cafe24.com
 2. 사용자명 : itwillbs6
