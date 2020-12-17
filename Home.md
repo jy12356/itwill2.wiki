@@ -7,7 +7,7 @@
 
 ## 카페24로그인 정보
 1. ID : itwillbs6
-2. PW: itwillbs8030909
+2. PW: it8030909
 
 ## 쁘띠 접속 정보(putty.exe 프로그램,DB백업/복구, 웹서버 시작/종료)
 1. 호스트네임 : itwillbs6.cafe24.com - open
