@@ -49,7 +49,7 @@
 ### DB
 워크벤치 - Server - Export => ....sql 
 
-### 웹주소 http://itwillbs6.cafe24.com/MODEL2/Main.book
+### 웹주소 http://itwillbs6.cafe24.com/itwill2th/Main.book
 ### id : itwillbs6
 ### pass : it8030909
 ### mysql/ftp pass : itwillbs8030909
